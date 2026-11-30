@@ -1,11 +1,8 @@
 public class Util{
     public static void main(String[] args) {
-        departement dep1=new departement("RSS","reseau system secrite","ye7jebouha");
-        departement dep2=new departement("DSI","Dev system informatique","meya");
-        departement dep3=new departement("DWM","Dev Web Multimedia","chikhani");
-        Etudiant etu1=new Etudiant(1,"25072","Ebilmali","Ahmed",dep1);
-        Etudiant etu2=new Etudiant(2,"25078","Elmahjoub","Abderahman",dep2);
-        Etudiant etu3=new Etudiant(3,"25029","Hamada","Med",dep3);
+        Etudiant etu1=new Etudiant(1,"25072","Ebilmali","Ahmed","RSS");
+        Etudiant etu2=new Etudiant(2,"25078","Elmahjoub","Abderahman","DSI");
+        Etudiant etu3=new Etudiant(3,"25029","Hamada","Med","DWM");
 
         ElementModule langageC= new ElementModule("C++S3","C++",3,2,2);
         ElementModule langagePHP= new ElementModule("PHPS3","PHP",3,2,2);
@@ -20,7 +17,6 @@ public class Util{
         afficher_note(b,"Ahmed","C++S3");
         nbr_etudiant_valider_une_elementmodule(b,"C++S3");
         affiche_moyene_general_etudiant(b,"25072");
-        Etudiant e2=new Etudiant(etu1);
     }
     public static  void afficher_note(Note[] b,String nom,String code){
             for(int i=0;i<=3;i++){
